@@ -2,7 +2,6 @@
 # 🌐 Personal Portfolio – Bandari Navya Sri
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Portfolio-Live-brightgreen?style=for-the-badge" />
   <img src="https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript&logoColor=black" />
@@ -206,9 +205,9 @@ Open `index.html` in your browser or use the Live Server extension in VS Code.
   </a>
 </p>
 
-- 🌐 **Portfolio:** [https://portfolio-navyasri.vercel.app/](https://portfolio-navyasri.vercel.app/)
-- 💼 **LinkedIn:** [https://www.linkedin.com/in/navyasribandari/](https://www.linkedin.com/in/navyasribandari/)
-- 💻 **GitHub:** [https://github.com/navyasribandari](https://github.com/navyasribandari)
+- 🌐 **Portfolio:** [Visit My Website](https://portfolio-navyasri.vercel.app/)
+- 💼 **LinkedIn:** [Connect with Me](https://www.linkedin.com/in/navyasribandari/)
+- 💻 **GitHub:** [navyasribandari](https://github.com/navyasribandari)
 - 📧 **Email:** [bandarinavyasrigoud@gmail.com](mailto:bandarinavyasrigoud@gmail.com)
 - 📍 **Location:** Hyderabad, Telangana, India
 
