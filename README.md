@@ -9,12 +9,14 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-navyasri.vercel.app/">
-    <strong>🚀 View Live Portfolio</strong>
+  <a href="https://portfolio-navyasri.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🚀_View_Live_Portfolio-Visit_Website-purple?style=for-the-badge" alt="View Portfolio"/>
   </a>
-  |
-  <a href="https://github.com/navyasribandari">
-    GitHub Profile
+  <a href="https://www.linkedin.com/in/navyasribandari/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/navyasribandari" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
@@ -192,10 +194,22 @@ Open `index.html` in your browser or use the Live Server extension in VS Code.
 
 ## 📬 Connect With Me
 
-- 🌐 **Portfolio:** [Visit My Website](https://portfolio-navyasri.vercel.app/)
-- 💻 **GitHub:** [navyasribandari](https://github.com/navyasribandari)
-- 💼 **LinkedIn:** [Connect with Me](https://www.linkedin.com/)
-- 📧 **Email:** bandarinavyasrigoud@gmail.com
+<p align="center">
+  <a href="https://portfolio-navyasri.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-purple?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/navyasribandari/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/navyasribandari" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
+
+- 🌐 **Portfolio:** [https://portfolio-navyasri.vercel.app/](https://portfolio-navyasri.vercel.app/)
+- 💼 **LinkedIn:** [https://www.linkedin.com/in/navyasribandari/](https://www.linkedin.com/in/navyasribandari/)
+- 💻 **GitHub:** [https://github.com/navyasribandari](https://github.com/navyasribandari)
+- 📧 **Email:** [bandarinavyasrigoud@gmail.com](mailto:bandarinavyasrigoud@gmail.com)
 - 📍 **Location:** Hyderabad, Telangana, India
 
 ---
