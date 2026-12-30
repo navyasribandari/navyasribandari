@@ -9,13 +9,13 @@
 
 <p align="center">
   <a href="https://portfolio-navyasri.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/🚀_View_Live_Portfolio-Visit_Website-purple?style=for-the-badge" alt="View Portfolio"/>
+    <img src="https://img.shields.io/badge/🚀_VIEW_LIVE_PORTFOLIO-purple?style=for-the-badge" alt="Portfolio"/>
   </a>
   <a href="https://www.linkedin.com/in/navyasribandari/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LINKEDIN-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/navyasribandari" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GITHUB-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
@@ -195,19 +195,19 @@ Open `index.html` in your browser or use the Live Server extension in VS Code.
 
 <p align="center">
   <a href="https://portfolio-navyasri.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-purple?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/🚀_VIEW_LIVE_PORTFOLIO-purple?style=for-the-badge" alt="Portfolio"/>
   </a>
   <a href="https://www.linkedin.com/in/navyasribandari/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LINKEDIN-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/navyasribandari" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GITHUB-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
-- 🌐 **Portfolio:** [Visit My Website](https://portfolio-navyasri.vercel.app/)
-- 💼 **LinkedIn:** [Connect with Me](https://www.linkedin.com/in/navyasribandari/)
-- 💻 **GitHub:** [navyasribandari](https://github.com/navyasribandari)
+- 🌐 **Portfolio:** [https://portfolio-navyasri.vercel.app/](https://portfolio-navyasri.vercel.app/)
+- 💼 **LinkedIn:** [https://www.linkedin.com/in/navyasribandari/](https://www.linkedin.com/in/navyasribandari/)
+- 💻 **GitHub:** [https://github.com/navyasribandari](https://github.com/navyasribandari)
 - 📧 **Email:** [bandarinavyasrigoud@gmail.com](mailto:bandarinavyasrigoud@gmail.com)
 - 📍 **Location:** Hyderabad, Telangana, India
 
